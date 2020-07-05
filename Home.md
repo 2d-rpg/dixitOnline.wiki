@@ -38,3 +38,10 @@ nodebrew use v14.5.0
 node -v
 ```
 `v14.5.0`となっていればOK!
+
+# 試運転
+
+# 参考資料
+
+- [MacにNode.jsをインストール](https://qiita.com/kyosuke5_20/items/c5f68fc9d89b84c0df09)
+- [いまさら聞けないWebSocketとSocket.IOの基礎知識＆インストール](https://www.atmarkit.co.jp/ait/articles/1603/14/news015.html)
