@@ -33,6 +33,11 @@ nodebrew ls
 ```
 nodebrew use v14.5.0
 ```
+`node`のパスを通し，`source`する
+```
+echo 'export PATH=$HOME/.nodebrew/current/bin:$PATH' >> ~/.zshrc
+source ~/.zshrc
+```
 `node`バージョン確認
 ```
 node -v
@@ -46,3 +51,4 @@ node -v
 - [MacにNode.jsをインストール](https://qiita.com/kyosuke5_20/items/c5f68fc9d89b84c0df09)
 - [いまさら聞けないWebSocketとSocket.IOの基礎知識＆インストール](https://www.atmarkit.co.jp/ait/articles/1603/14/news015.html)
 - [チャットアプリ開発に見る、Socket.IOの基本ライブラリの使い方](https://www.atmarkit.co.jp/ait/articles/1604/27/news026.html)
+-[使うのはJavaScriptとNode.jsだけ！30分で3Dオンライン対戦ゲームを作って公開してみた](https://paiza.hatenablog.com/entry/paizacloud_online_multiplayer_game)
