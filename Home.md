@@ -45,6 +45,28 @@ node -v
 `v14.5.0`となっていればOK!
 
 # 試運転
+このリポジトリをクローン
+```
+git clone https://github.com/2d-rpg/dixitOnline.git
+cd dixitOnline
+```
+masterブランチからdevelopブランチに移動
+```
+git checkout develop
+```
+各自の開発ブランチ生成(`${yourname}`は`watanabe`or`yoshikawa`)
+```
+git checkout -b feature/${yourname}
+```
+リモートにpush
+```
+git push --set-upstream origin feature/${yourname}
+```
+(ローカル)サーバー起動
+```
+node main.js
+```
+ブラウザから`localhost:3000`にアクセス
 
 # 参考資料
 
