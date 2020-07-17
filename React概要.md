@@ -1,12 +1,12 @@
 # コンポーネントの作り方
 
 まず，index.htmlの`body`内に以下のようにidが`root`に設定された`div`タグが存在する．
-```
+```html
 <div id="root"></div>
 ```
 
 この`div`タグをindex.jsで以下のようにrenderする．
-```
+```javascript
 ReactDOM.render(
   <React.StrictMode>
     <App />
@@ -20,7 +20,7 @@ ReactDOM.render(
 
 ## 関数コンポーネント
 
-```
+```javascript
 function Example(props) {
   // You can use Hooks here!
   return <div />;
@@ -29,7 +29,7 @@ function Example(props) {
 
 ## クラスコンポーネント
 
-```
+```javascript
 class Example extends React.Component {
   constructor(props) {
     super(props);
