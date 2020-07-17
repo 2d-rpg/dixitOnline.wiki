@@ -58,3 +58,7 @@ class Example extends React.Component {
   }
 }
 ```
+
+# 参考文献
+
+- [I'm getting error using laravel and react “Invalid DOM property `for`. Did you mean `htmlFor`”](https://stackoverflow.com/questions/59924585/im-getting-error-using-laravel-and-react-invalid-dom-property-for-did-you-m)
