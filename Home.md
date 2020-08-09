@@ -44,7 +44,7 @@ node -v
 ```
 `v14.5.0`となっていればOK!
 
-# 試運転
+# ローカルでの試運転
 このリポジトリをクローン
 ```
 git clone https://github.com/2d-rpg/dixitOnline.git
@@ -64,11 +64,11 @@ git push --set-upstream origin feature/${yourname}
 ```
 (ローカル)サーバー起動
 ```
-cd backend && node server.js
+cd backend && npm install || node server.js
 ```
 別ウィンドウでReactのdevelopmentサーバ起動
 ```
-cd frontend && npm start
+cd frontend && npm install || npm start
 ```
 ブラウザから`localhost:3000`にアクセス
 
