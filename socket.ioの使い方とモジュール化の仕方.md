@@ -18,7 +18,7 @@ const socket = io();
 
 ### 1.1. サーバからクライアント全体に送る
 
-![](wiki/wiki_server_to_all_clients.png)
+![](wiki/images/wiki_server_to_all_clients.png)
 
 * サーバーサイドのjavascript上で以下のように書けば良い．
 
@@ -28,7 +28,7 @@ io.sockets.emit('クライアントに送る際のイベント名', ${データ}
 
 ### 1.2. サーバーから特定のクライアントに送る
 
-![](wiki/wiki_server_to_client.pdf)
+![](wiki/images/wiki_server_to_client.pdf)
 
 * サーバーサイドのjavascript上で以下のようにクライアントから送られてきたイベントに応答する形で書けば良い．
 * ソケットIDを取得するために`io.on('connection', function(socket){})`の関数処理内に記述する．
@@ -44,7 +44,7 @@ io.on('connection', function(socket) {
 
 ### 1.3. クライアントからサーバーに送る
 
-![](wiki/wiki_client_to_server.pdf)
+![](wiki/images/wiki_client_to_server.pdf)
 
 * クライアントサイドのjavascript上で以下のように書けば良い．
 * 主な使い方としては，`$(document).on(event => )`等のイベント処理内に書くことが多い．
@@ -57,7 +57,7 @@ socket.emit('サーバーに送るイベント名', ${データ})
 
 ### 2.1. サーバーがクライアントから受け取る
 
-![](wiki/wiki_client_to_server.pdf)
+![](wiki/images/wiki_client_to_server.pdf)
 
 * サーバーサイドのjavascript上で以下のように書けば良い．
 * `io.on('connection', function(socekt) {})`内にイベント処理一覧を`socket.on()`で登録していく．
@@ -72,7 +72,7 @@ io.on('connection', function(socket) {
 
 ### 2.2. クライアントがサーバーから受け取る
 
-![](wiki/wiki_server_to_client.pdf)
+![](wiki/images/wiki_server_to_client.pdf)
 
 * クライアントサイドのjavascript上で以下のように書けば良い．
 
