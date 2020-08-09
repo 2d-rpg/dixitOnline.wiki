@@ -64,7 +64,11 @@ git push --set-upstream origin feature/${yourname}
 ```
 (ローカル)サーバー起動
 ```
-node main.js
+cd backend && node server.js
+```
+別ウィンドウでReactのdevelopmentサーバ起動
+```
+cd frontend && npm start
 ```
 ブラウザから`localhost:3000`にアクセス
 
