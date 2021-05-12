@@ -87,3 +87,8 @@ buildが成功した場合のみpublishを実行したいのであれば、上�
         matrix:
           os: [ ubuntu-latest, windows-latest, macOS-latest ]
 ```
+
+## 実際のCI用のyml
+上記で紹介したレベルのworkflowは実用的ではないので、実際使われているCI用のymlファイルを是非参考に。
+
+- [Rust言語](https://github.com/rust-lang/rust/actions/runs/835547518/workflow)
